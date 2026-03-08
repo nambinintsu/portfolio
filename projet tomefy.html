@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Tomefy Nomena</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot" data-cursor></div>
+    <div class="cursor-outline" data-cursor></div>
+
+    <div class="background-circles">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+    </div>
+
+    <header class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">Tomefy.</div>
+            <nav>
+                <a href="#accueil">Accueil</a>
+                <a href="#a-propos">À propos</a>
+                <a href="#parcours">Parcours</a>
+                <a href="#competences">Compétences</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="accueil" class="glass-section hero-section fade-in">
+            <div class="profile-img">
+                <img src="sary.png" alt="Photo de Tomefy">
+            </div>
+            <div class="profile-text text-center">
+                <h1>NAMBININTSOA <span class="highlight">Tomefy Nomena</span></h1>
+                <p class="subtitle">Étudiante en Informatique (L1 DA2I)</p>
+                <a href="#contact" class="btn-primary">Me contacter</a>
+            </div>
+        </section>
+
+        <section id="a-propos" class="glass-section slide-up">
+            <h2 class="section-title"><i class="fas fa-user"></i> À propos de moi</h2>
+            <div class="grid-2-cols">
+                <div>
+                    <h3>Informations Personnelles</h3>
+                    <ul class="info-list">
+                        <li><strong>Née le :</strong> 17 Décembre 2008</li>
+                        <li><strong>Nationalité :</strong> Malagasy</li>
+                        <li><strong>Situation :</strong> Célibataire</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Mes Qualités</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Ponctuelle, motivée et dynamique</li>
+                        <li><i class="fas fa-check"></i> Toujours à l'écoute des autres</li>
+                        <li><i class="fas fa-check"></i> Flexible, bien organisée et méthodique</li>
+                        <li><i class="fas fa-check"></i> Sérieuse et apte à travailler en équipe</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="parcours" class="glass-section slide-up">
+            <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Mon Parcours</h2>
+            <div class="timeline">
+                <div class="item">
+                    <span class="year">2026</span>
+                    <p><strong>Licence 1 Informatique (DA2I)</strong></p>
+                    <p class="text-sm">En cours d'obtention</p>
+                </div>
+                <div class="item">
+                    <span class="year">2025</span>
+                    <p><strong>Baccalauréat</strong></p>
+                </div>
+                <div class="item">
+                    <span class="year">2022</span>
+                    <p><strong>Brevet d'Études du Premier Cycle (BEPC)</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="competences" class="glass-section slide-up">
+            <h2 class="section-title"><i class="fas fa-laptop-code"></i> Compétences & Langues</h2>
+            <div class="grid-2-cols">
+                <div>
+                    <h3>Aptitudes Professionnelles</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-star"></i> Disponible immédiatement et en province</li>
+                        <li><i class="fas fa-star"></i> Sens des responsabilités et prise de décision</li>
+                        <li><i class="fas fa-star"></i> Grande capacité d'adaptation rapide</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 2rem;">Centres d'intérêt</h3>
+                    <div class="hobbies">
+                        <span class="hobby-tag"><i class="fas fa-music"></i> Danse</span>
+                        <span class="hobby-tag"><i class="fas fa-headphones"></i> Musique</span>
+                        <span class="hobby-tag"><i class="fas fa-basketball-ball"></i> Basketball</span>
+                        <span class="hobby-tag"><i class="fas fa-gamepad"></i> Gaming</span>
+                    </div>
+                </div>
+                <div>
+                    <h3>Langues</h3>
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>Langue</th>
+                                <th>Oral</th>
+                                <th>Écrit</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Français</td>
+                                <td><span class="badge">Très Bien</span></td>
+                                <td><span class="badge">Bien</span></td>
+                            </tr>
+                            <tr>
+                                <td>Anglais</td>
+                                <td><span class="badge">Assez Bien</span></td>
+                                <td><span class="badge">Bien</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="glass-section slide-up">
+            <h2 class="section-title text-center"><i class="fas fa-paper-plane"></i> Me Contacter</h2>
+            <div class="contact-cards">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Adresse</h4>
+                    <p>Antady, Fianarantsoa</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h4>Téléphone</h4>
+                    <p>034 68 199 17</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email</h4>
+                    <p>nambinintsoatoum@gmail.com</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        const cursorDot = document.querySelector(".cursor-dot");
+        const cursorOutline = document.querySelector(".cursor-outline");
+
+        window.addEventListener("mousemove", function (e) {
+            const posX = e.clientX;
+            const posY = e.clientY;
+
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
+
+            cursorOutline.animate({
+                left: `${posX}px`,
+                top: `${posY}px`
+            }, { duration: 500, fill: "forwards" });
+        });
+
+        // Apparition au scroll (Scroll Reveal basique)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                    entry.target.style.opacity = 1;
+                }
+            });
+        });
+
+        document.querySelectorAll('.slide-up').forEach((el) => {
+            el.style.animationPlayState = 'paused';
+            el.style.opacity = 0;
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
